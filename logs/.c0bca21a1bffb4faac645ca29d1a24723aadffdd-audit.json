@@ -1,0 +1,55 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\shubh\\website\\nodejs\\new\\logs\\.c0bca21a1bffb4faac645ca29d1a24723aadffdd-audit.json",
+    "files": [
+        {
+            "date": 1772474284999,
+            "name": "C:\\shubh\\website\\nodejs\\new\\logs\\combined-2026-03-02.log",
+            "hash": "ca9861f9a6d24d120829e95d629872554965c52e28200d2c418e959cc764efd6"
+        },
+        {
+            "date": 1772538814860,
+            "name": "C:\\shubh\\website\\nodejs\\new\\logs\\combined-2026-03-03.log",
+            "hash": "6577d57c20e7763b1b1f39c950f79ba9211ca53bbc0abedb064572b9f90dc699"
+        },
+        {
+            "date": 1772567310237,
+            "name": "C:\\shubh\\website\\nodejs\\new\\logs\\combined-2026-03-04.log",
+            "hash": "943e7a16cc8952afe056a9b9b09ecac7e11f25952dd9a6bbcff8e3c029684d7a"
+        },
+        {
+            "date": 1772662017757,
+            "name": "C:\\shubh\\website\\nodejs\\new\\logs\\combined-2026-03-05.log",
+            "hash": "311d123631f1a2f6993a083715e8d7b78ffe34689ad39df158c015de95014e46"
+        },
+        {
+            "date": 1773044831692,
+            "name": "C:\\shubh\\website\\nodejs\\new\\logs\\combined-2026-03-09.log",
+            "hash": "aeaa42524a597e87ef799aa1f38c681a4b157b62d4748b84f2ae7b1eedbc6ffe"
+        },
+        {
+            "date": 1773089210554,
+            "name": "C:\\shubh\\website\\nodejs\\new\\logs\\combined-2026-03-10.log",
+            "hash": "57576f4bbb3b06e6e45fb12e81f417d57524a87ecaef11d0dad56bb76a556067"
+        },
+        {
+            "date": 1773171716133,
+            "name": "C:\\shubh\\website\\nodejs\\new\\logs\\combined-2026-03-11.log",
+            "hash": "89f6f2814ecb9d3273bafdf76e123a0fd00e4d3747587813fecac266bb2b676b"
+        },
+        {
+            "date": 1773297347562,
+            "name": "C:\\shubh\\website\\nodejs\\new\\logs\\combined-2026-03-12.log",
+            "hash": "9988dfa86d6c2408dcd3a8a7b777dd2febd2c7b2436c1adb23d00840f9f2cdb1"
+        },
+        {
+            "date": 1773440910202,
+            "name": "C:\\shubh\\website\\nodejs\\new\\logs\\combined-2026-03-14.log",
+            "hash": "a5a179d8d8674f9e70e001abb601e7c0a1a995d3f0bb1a956d08e84a01ac1ba5"
+        }
+    ],
+    "hashType": "sha256"
+}

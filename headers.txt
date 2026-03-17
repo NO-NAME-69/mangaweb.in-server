@@ -1,0 +1,52 @@
+* Host mangaweb.in:443 was resolved.
+* IPv6: 2606:4700:3033::6815:23ba, 2606:4700:3032::ac43:b297
+* IPv4: 104.21.35.186, 172.67.178.151
+*   Trying [2606:4700:3033::6815:23ba]:443...
+* schannel: disabled automatic use of client certificate
+* ALPN: curl offers http/1.1
+* ALPN: server accepted http/1.1
+* Established connection to mangaweb.in (2606:4700:3033::6815:23ba port 443) from 2401:4900:8822:a68d:2c71:52ee:2de5:61b4 port 61356 
+* using HTTP/1.x
+> GET /imageserver/Asura%20Scans%20(EN)/The%20Greatest%20Estate%20Developer/Chapter%201/013.webp HTTP/1.1
+> Host: mangaweb.in
+> User-Agent: curl/8.18.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 200 OK
+< Date: Tue, 03 Mar 2026 16:53:07 GMT
+< Content-Type: image/webp
+< Content-Length: 492304
+< Connection: keep-alive
+< access-control-allow-credentials: true
+< Cache-Control: public, max-age=31536000, immutable
+< content-security-policy: default-src 'self';script-src 'self' 'unsafe-inline' 'unsafe-eval' https://pl28621994.effectivegatecpm.com https://*.effectivegatecpm.com https://*.adsterra.com;style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;font-src 'self' https://fonts.gstatic.com;img-src 'self' data: blob: https://placehold.co https://*.effectivegatecpm.com https://*.adsterra.com https:;connect-src 'self' https://*.effectivegatecpm.com https://*.adsterra.com;frame-src 'self' https://*.effectivegatecpm.com https://*.adsterra.com;media-src 'self';object-src 'none';frame-ancestors 'none';base-uri 'self';form-action 'self';upgrade-insecure-requests;script-src-attr 'none'
+< cross-origin-opener-policy: same-origin
+< cross-origin-resource-policy: cross-origin
+< etag: W/"78310-19cb3772706"
+< last-modified: Tue, 03 Mar 2026 11:30:56 GMT
+< origin-agent-cluster: ?1
+< referrer-policy: no-referrer
+< strict-transport-security: max-age=31536000; includeSubDomains
+< vary: Origin
+< x-content-type-options: nosniff
+< x-dns-prefetch-control: off
+< x-download-options: noopen
+< x-frame-options: SAMEORIGIN
+< x-permitted-cross-domain-policies: none
+< x-xss-protection: 0
+< Accept-Ranges: bytes
+< Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+< Age: 2375
+< cf-cache-status: HIT
+< Speculation-Rules: "/cdn-cgi/speculation"
+< Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JUGKU43%2BYO%2FFXsackkSK258HJvOplknoLD7wLKIP9nFmGhMiYaKkPMqX0zb%2F%2BCjXcfDqLY2MfzBGB7hmzGrEKxq0diD0gzK6aRRQKOorz5Fn9ThnrMpD"}]}
+< Server: cloudflare
+< CF-RAY: 9d6a27d09d81e9e9-MRS
+< alt-svc: h3=":443"; ma=86400
+< 
+* client returned ERROR on write of 6346 bytes
+* closing connection #0
