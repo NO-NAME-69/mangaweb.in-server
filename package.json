@@ -7,9 +7,10 @@
     "dev": "concurrently \"npm:server\" \"vite --host\"",
     "build": "vite build",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview",
+    "preview": "npm run build && wrangler dev",
     "server": "node server.js",
-    "start": "node server.js"
+    "start": "node server.js",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
@@ -34,6 +35,7 @@
     "winston-daily-rotate-file": "^5.0.0"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.29.0",
     "@types/react": "^18.2.15",
     "@types/react-dom": "^18.2.7",
     "@vitejs/plugin-react": "^4.0.3",
@@ -46,7 +48,8 @@
     "postcss": "^8.4.27",
     "tailwindcss": "^3.3.3",
     "terser": "^5.46.0",
-    "vite": "^7.3.1"
+    "vite": "^7.3.1",
+    "wrangler": "^4.74.0"
   },
   "description": "",
   "main": "postcss.config.js",
